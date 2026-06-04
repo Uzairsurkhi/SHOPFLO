@@ -1,0 +1,29 @@
+{
+  "name": "fakestore-cart-api-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cart CRUD API test automation for https://fakestoreapi.com/",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:ui": "vitest --ui",
+    "test:cart": "vitest run tests/cart",
+    "test:auth": "vitest run tests/auth",
+    "test:contract": "vitest run tests/contract",
+    "test:update-snapshots": "vitest run tests/contract --update",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "axios": "^1.9.0",
+    "dotenv": "^16.5.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4",
+    "zod": "^3.25.28"
+  }
+}

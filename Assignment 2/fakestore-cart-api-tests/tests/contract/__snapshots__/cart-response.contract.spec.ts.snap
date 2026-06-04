@@ -1,0 +1,61 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Cart API response contract (shape snapshots) > DELETE /carts/:id response shape is cart entity or null > cart-delete 1`] = `null`;
+
+exports[`Cart API response contract (shape snapshots) > GET /carts list shape matches contract snapshot > cart-list-get 1`] = `
+[
+  {
+    "date": "string",
+    "id": "number",
+    "products": [
+      {
+        "productId": "number",
+        "quantity": "number",
+      },
+    ],
+    "userId": "number",
+  },
+]
+`;
+
+exports[`Cart API response contract (shape snapshots) > GET /carts/:id shape matches contract snapshot > cart-single-get 1`] = `
+{
+  "date": "string",
+  "id": "number",
+  "products": [
+    {
+      "productId": "number",
+      "quantity": "number",
+    },
+  ],
+  "userId": "number",
+}
+`;
+
+exports[`Cart API response contract (shape snapshots) > POST /carts response shape matches contract snapshot > cart-create-post 1`] = `
+{
+  "date": "string",
+  "id": "number",
+  "products": [
+    {
+      "productId": "number",
+      "quantity": "number",
+    },
+  ],
+  "userId": "number",
+}
+`;
+
+exports[`Cart API response contract (shape snapshots) > PUT /carts/:id preserves cart entity shape > cart-update-put 1`] = `
+{
+  "date": "string",
+  "id": "number",
+  "products": [
+    {
+      "productId": "number",
+      "quantity": "number",
+    },
+  ],
+  "userId": "number",
+}
+`;
